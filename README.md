@@ -9,6 +9,17 @@
 > 게시글은 브라우저(localStorage)에만 저장돼서 다른 사람에게는 보이지 않습니다.
 > API 키를 공개할 수 없어서 **AI 기능(차트 분석, 글 다듬기)만 시연판에서 꺼져 있습니다.**
 
+<table>
+<tr>
+<td align="center"><b>메인</b><br><img src="screenshots/01_F1103_메인페이지.png" width="100%"></td>
+<td align="center"><b>데이터 인사이트</b><br><img src="screenshots/11_F1115_대시보드_전체.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><b>AI 차트 분석</b><br><img src="screenshots/23_F1117_AI차트분석_결과.png" width="100%"></td>
+<td align="center"><b>게시글 · 댓글</b><br><img src="screenshots/18_F1112_게시글상세_댓글.png" width="100%"></td>
+</tr>
+</table>
+
 ---
 
 ## 0. 실행 방법
