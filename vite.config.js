@@ -3,6 +3,8 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
+  // GitHub Pages(https://<id>.github.io/chaeksup/)에 올릴 때만 하위 경로를 붙인다
+  base: process.env.PAGES_BASE || '/',
   plugins: [vue()],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
